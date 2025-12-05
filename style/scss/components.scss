@@ -1,0 +1,93 @@
+@use 'vars' as *;
+
+html {
+  scroll-behavior: smooth;
+}
+
+.button {
+  color: white;
+  border: 1px solid $golden;
+  padding: 12px 10px;
+  background-color: $golden;
+  cursor: pointer;
+  transition: all 300ms linear;
+  width: 100%;
+  text-align: center;
+
+  &:hover {
+    opacity: .8;
+  }
+
+  &--outline {
+    background-color: transparent;
+
+    &:hover {
+      opacity: 1;
+      background-color: $golden;
+    }
+  }
+}
+
+.link {
+  cursor: pointer;
+  &:hover {
+    color: $golden;
+    text-decoration: underline;
+  }
+}
+
+.inputBox {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  //flex-grow: 1;
+  flex-basis: 48%;
+
+  &__input {
+    background-color: #fff;
+    border: 1px solid #495057;
+    padding: 12px 15px;
+    font-size: 12px;
+
+    &:focus {
+      outline: none;
+      border: 1px solid $golden;
+    }
+
+    &::placeholder {
+      color: #818181;
+    }
+  }
+
+  &__textarea {
+    resize: none;
+    height: 116px;
+  }
+}
+
+.custom-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  cursor: pointer;
+
+  &__input {
+    appearance: none;
+    margin: 0;
+    position: relative;
+    width: 20px;
+    height: 20px;
+    border: 1px solid #495057;
+    cursor: pointer;
+  }
+
+  &__input:checked {
+    &:before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      display: flex;
+      background-color: $golden;
+    }
+  }
+}

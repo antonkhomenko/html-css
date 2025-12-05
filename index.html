@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>TravelBlog</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+	      rel="stylesheet">
+	<link rel="stylesheet" href="style/css/normalize.css">
+	<link rel="stylesheet" href="style/css/main.css">
+</head>
+
+<body class="flex flex-col min-h-screen">
+	<!-- Use https://picsum.photos to display images -->
+	<header class="header">
+		<div class="container">
+			<nav class="flex justify-between">
+				<a href="#" class="logo">
+					<span class="logo__golden">travel</span>
+					blog
+				</a>
+				
+				<ul class="nav-list">
+					<li class="nav-list__item">
+						<a href="#">Articles</a>
+					</li>
+					<li class="nav-list__item">
+						<a href="#">Sign in</a>
+					</li>
+				</ul>
+			</nav>
+		</div>
+	</header>
+	
+	<main class="flex-1">
+		<section class="hero flex">
+			<img src="https://picsum.photos/1430/740.jpg" alt="hero-img" class="hero__bg">
+			<div class="container hero__container flex-1 z-10">
+				<h1 class="hero__title">
+					<span>Welcome to Travel Blog:</span>
+					<span>Insights, Inspiration, and More!</span>
+				</h1>
+				<span class="hero__divider"></span>
+				<p class="hero__text">
+					Insights, inspiration, and practical advice on a wide range of topics. Whether you're looking for
+					the latest trends, expert tips, or simply a bit of inspiration to brighten your day!
+				</p>
+				<a class="button button--outline" href="#latest-articles">Scroll to articles</a>
+			</div>
+		</section>
+		<section class="latest-articles" id="latest-articles">
+			<div class="container flex flex-col gap-6 sm:gap-12 md:gap-[62px]">
+				<header class="flex flex-col gap-1.5 sm:gap-3 items-center">
+					<h2 class="text-xl sm:text-2xl md:text-[28px] font-bold">Latest articles</h2>
+					<p class="text-black text-center">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+				</header>
+				
+				<div class="latest-articles__content flex flex-col gap-6">
+					<ul class="tag-list">
+						<li class="tag-list__item tag-list__item--active"><a href="#">All</a></li>
+						<li class="tag-list__item"><a href="#">Adventure</a></li>
+						<li class="tag-list__item"><a href="#">Travel</a></li>
+						<li class="tag-list__item"><a href="#">Fashion</a></li>
+						<li class="tag-list__item"><a href="#">Technology</a></li>
+						<li class="tag-list__item"><a href="#">Branding</a></li>
+					</ul>
+					
+					<div class="flex justify-start flex-wrap gap-5">
+						<div class="article">
+							<img src="https://picsum.photos/300/280" alt="article-img" class="article__img">
+							<div class="article__content">
+								<span class="text-[12px]">08.08.2021</span>
+								<h4 class="article__title">
+									<a href="#">Lorem ispum dolor sit amet ipsum dolor ipsum</a>
+								</h4>
+								<p class="text-[12px]">
+									Why do programmers prefer dark mode?
+									Because light attracts bugs! Lorem ipsum dolor sit amet hue hue
+								</p>
+							</div>
+						</div>
+						<div class="article">
+							<img src="https://picsum.photos/300/280" alt="article-img" class="article__img">
+							<div class="article__content">
+								<span class="text-[12px]">08.08.2021</span>
+								<h4 class="article__title">
+									<a href="#">Lorem ispum dolor sit</a>
+								</h4>
+								<p class="text-[12px]">
+									Why do programmers prefer dark mode?
+									Because light attracts bugs! Lorem ipsum dolor sit amet hue hue
+								</p>
+							</div>
+						</div>
+						<div class="article">
+							<img src="https://picsum.photos/300/280" alt="article-img" class="article__img">
+							<div class="article__content">
+								<span class="text-[12px]">08.08.2021</span>
+								<h4 class="article__title">
+									<a href="#">Dream destinations to visit this year</a>
+								</h4>
+								<p class="text-[12px]">
+									Why do programmers prefer dark mode?
+									Because light attracts bugs! Lorem ipsum dolor sit amet hue hue
+								</p>
+							</div>
+						</div>
+						<div class="article">
+							<img src="https://picsum.photos/300/280" alt="article-img" class="article__img">
+							<div class="article__content">
+								<span class="text-[12px]">08.08.2021</span>
+								<h4 class="article__title">
+									<a href="#">Dream destinations to visit this year</a>
+								</h4>
+								<p class="text-[12px]">
+									Why do programmers prefer dark mode?
+									Because light attracts bugs! Lorem ipsum dolor sit amet hue hue
+								</p>
+							</div>
+						</div>
+					</div>
+				
+				</div>
+			</div>
+		</section>
+		<section class="sing-in-section">
+			<div class="container flex flex-col gap-7 sm:gap-10 md:gap-[64px]">
+				<h2 class="font-bold text-[28px] text-center">Sing in form</h2>
+				
+				<form action="#" method="POST" class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-6 md:gap-y-4">
+					<div class="inputBox">
+						<label for="name" class="inputBox__label">Name</label>
+						<input type="text" id="name" name="name" class="inputBox__input" placeholder="Your name">
+					</div>
+					<div class="inputBox">
+						<label for="surname" class="inputBox__label">Surname</label>
+						<input type="text" id="surname" name="surname" class="inputBox__input"
+						       placeholder="Your surname">
+					</div>
+					
+					<div class="inputBox">
+						<label for="email" class="inputBox__label">E-mail</label>
+						<input type="email" id="email" name="email" class="inputBox__input"
+						       placeholder="example@email.com">
+					</div>
+					<div class="inputBox">
+						<label for="password" class="inputBox__label">Password</label>
+						<input type="password" id="password" name="password" class="inputBox__input"
+						       placeholder="********">
+					</div>
+					
+					<div class="inputBox">
+						<label for="content">Content</label>
+						<textarea name="content" id="content" placeholder="Message"
+						          class="inputBox__input inputBox__textarea"></textarea>
+					</div>
+					
+					<div class="flex flex-col justify-between items-start md:pt-[26px] gap-4 grow">
+						<div class="flex flex-col gap-3.5">
+							<label for="consent-one" class="custom-checkbox">
+								<input type="checkbox" id="consent-one" name="consent" class="custom-checkbox__input">
+								Consent one
+							</label>
+							
+							<label for="consent-two" class="custom-checkbox">
+								<input type="checkbox" id="consent-two" name="consent" class="custom-checkbox__input" checked>
+								Consent two (pre checked)
+							</label>
+						</div>
+						
+						
+						<button type="submit" class="button md:max-w-[320px]">Submit</button>
+					</div>
+				
+				
+				</form>
+			</div>
+		</section>
+	</main>
+	
+	<footer class="footer">
+		<section class="footer__info">
+			<div class="container footer__info-container">
+				<div class="footer__column">
+					<h4 class="footer__title">Contact the Publisher</h4>
+					<ul class="footer__list">
+						<li>
+							<a href="mailto:example@email.com" class="link">example@email.com</a>
+						</li>
+						<li>
+							<a href="tel:+944450904505" class="link">+944 450 904 505</a>
+						</li>
+					</ul>
+				</div>
+				
+				<div class="footer__column">
+					<div class="footer__title">Explore</div>
+					<ul class="footer__list">
+						<li>
+							<a href="#" class="link">About</a>
+						</li>
+						<li>
+							<a href="#" class="link">Partners</a>
+						</li>
+						<li>
+							<a href="#" class="link">Job Opportunities</a>
+						</li>
+						<li>
+							<a href="#" class="link">Advertise</a>
+						</li>
+						<li>
+							<a href="#" class="link">Membership</a>
+						</li>
+					</ul>
+				</div>
+			
+				<div class="footer__column">
+					<div class="footer__title">Headquarter</div>
+					<p class="text-[12px]">
+						1999 Middleville,<br>
+						NY 1001, New York<br>
+						USA
+					</p>
+				</div>
+			</div>
+		</section>
+		<div class="footer__bottom">
+			<div class="container flex flex-col gap-y-2.5 sm:flex-row justify-between items-center">
+				<span class="font-bold">2024 | Travel Blog </span>
+				<a href="#" class="link">Subscribe Now</a>
+			</div>
+		</div>
+	</footer>
+	<script src="js/script.js"></script>
+</body>
+
+</html>
